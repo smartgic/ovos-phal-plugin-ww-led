@@ -7,4 +7,4 @@ on:
       - master
 jobs:
   license_tests:
-    uses: neongeckocom/.github/.github/workflows/license_tests.yml@master
+    uses: neongeckocom/.github/.github/workflows/license_tests.yml@7c311add9f41ad6c154ea6f97cfca8d77d972c5d # master, before 2026-12-30
